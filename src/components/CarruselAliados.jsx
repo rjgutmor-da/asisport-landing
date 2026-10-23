@@ -21,6 +21,7 @@ const LOGOS_FALLBACK = [
   { src: '/logos/logo-metegol.png', alt: 'METEGOL FC' },
   { src: '/logos/logo_mu2.png', alt: 'Muchachos Unidos (MU2)' },
   { src: '/logos/logo_illimani.png', alt: 'ILLIMANI Fútbol Club' },
+  { src: '/logos/logo_adbcallao.png', alt: 'ADB CALLAO' },
 ];
 
 export default function CarruselAliados() {
