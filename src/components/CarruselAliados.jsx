@@ -23,6 +23,7 @@ const LOGOS_FALLBACK = [
   { src: '/logos/logo_illimani.png', alt: 'ILLIMANI Fútbol Club' },
   { src: '/logos/logo_adbcallao.png', alt: 'ADB CALLAO' },
   { src: '/logos/logo-olegol.png', alt: 'Olegol / Escuela de fútbol El Semillero' },
+  { src: '/logos/logo_leoneskids.png', alt: 'Leones Kids' },
 ];
 
 export default function CarruselAliados() {
