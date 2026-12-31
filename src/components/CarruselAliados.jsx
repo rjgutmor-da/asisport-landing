@@ -24,6 +24,8 @@ const LOGOS_FALLBACK = [
   { src: '/logos/logo_adbcallao.png', alt: 'ADB CALLAO' },
   { src: '/logos/logo-olegol.png', alt: 'Olegol / Escuela de fútbol El Semillero' },
   { src: '/logos/logo_leoneskids.png', alt: 'Leones Kids' },
+  { src: '/logos/logo_battyVaca.png', alt: 'Batty Vaca' },
+  { src: '/logos/logo_BambiBengolea.png', alt: 'Bambi Bengolea' },
 ];
 
 export default function CarruselAliados() {
